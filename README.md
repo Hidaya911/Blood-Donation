@@ -378,9 +378,6 @@ git push origin feature/your-feature
 
 ---
 
-# 👩‍💻 Author
-
-**Aya Sulyman**
 
 Built with ❤️ using **Vue.js, TypeScript, Fastify, and MongoDB**.
 
