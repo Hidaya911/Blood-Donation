@@ -22,7 +22,8 @@ export async function createBloodDonationHandler(
   request: FastifyRequest<{ Body: CreateBloodDonationBody }>,
   reply: FastifyReply,
 ) {
-  const donorId = (request.user as any)?.id ?? (request.user as any)?._id;
+  const reqAny = request as any;
+  const donorId = reqAny.user?.id ?? reqAny.user?._id;
 
   if (!donorId) {
     return reply.code(401).send({
